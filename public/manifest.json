@@ -1,0 +1,26 @@
+{
+  "name": "دليل الطوارئ — لبنان ٢٠٢٦",
+  "short_name": "طوارئ لبنان",
+  "description": "دليل طوارئ للمواطنين اللبنانيين النازحين",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAFAF8",
+  "theme_color": "#BF0A30",
+  "lang": "ar",
+  "dir": "rtl",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

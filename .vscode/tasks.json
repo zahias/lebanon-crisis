@@ -1,0 +1,12 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Start Lebanon Crisis Dev Server",
+			"type": "shell",
+			"command": "cd /Users/zahi/lebanon-crisis && npx next dev --port 3000",
+			"isBackground": true,
+			"problemMatcher": []
+		}
+	]
+}
